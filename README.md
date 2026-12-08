@@ -81,10 +81,10 @@ net   = gross × 0.87
 
 ```text
 ┌────────────────────────┐        TCP/IP, JSON        ┌──────────────────────────┐
-│  JavaFX клиент         │  ────────────────────────►  │  Сервер (ServerSocket)   │
-│  Pages + ClientContext │  ◄────────────────────────  │  ClientHandler (пул)     │
-│  NetworkClient         │                             │  RequestDispatcher       │
-└────────────────────────┘                             │  Services → JDBC         │
+│  JavaFX клиент         │  ────────────────────────► │  Сервер (ServerSocket)   │
+│  Pages + ClientContext │  ◄──────────────────────── │  ClientHandler (пул)     │
+│  NetworkClient         │                            │  RequestDispatcher       │
+└────────────────────────┘                            │  Services → JDBC         │
                                                       └────────────┬─────────────┘
                                                                    │
                                                       ┌────────────▼─────────────┐
@@ -200,8 +200,6 @@ k1/
 - **JDK 21** или новее;
 - **Maven 3.8+**;
 - **PostgreSQL 14+** (локальный или удалённый сервер);
-- IDEA / Eclipse / VS Code — на выбор;
-- свободный порт **12345** для сервера.
 
 ---
 
